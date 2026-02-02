@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Course Registration Form</h1>
+    <form>
+        <fieldset>
+            <legend>Personal details</legend>
+            <table>
+                <tr>
+                    <td><label for="fname">First Name</label></td>
+                    <td><input name="fname" id="fname" type="text"></input></td>
+                </tr>
+                <tr>
+                    <td><label for="sname">Surname</label></td>
+                    <td><input name="sname" id="sname" type="text" required></input></td>
+                </tr>
+                <tr>
+                    <td><label for="mno">Mobile Number</label></td>
+                    <td><input name="mno" id="mno" type="tel"></input></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Email</label></td>
+                    <td><input name="email" id="email" type="mail" placeholder="abcd@gmail.com"></input></td>
+                </tr>
+                <tr>
+                    <td><label for="pswd">Password</label></td>
+                    <td><input name="pswd" id="pswd" type="password" required></input></td>
+                </tr>
+                <tr>
+                    <td><label for="cpswd">Confirm Password</label></td>
+                    <td><input name="cpswd" id="cpswd" type="password"></input></td>
+                </tr>
+                <tr>
+                    <td><label for="dob">DOB</label></td>
+                    <td><input name="dob" id="dob" type="date"></input></td>
+                </tr>
+                <tr>
+                    <td><labek for="gender">Gender</labek></td>
+                    <td><input name="gender" id="gender" type="radio" value="MALE">Male</input>
+                        <input name="gender" id="gender" type="radio" value="FEMALE">Female</input>
+                        <input name="gender" id="gender" type="radio" value="Other">Other</input>
+                    </td>
+                </tr>
+                <tr>
+                    <td> <label for="ch">Select Country</label></td>
+                    <td><select name="ch" id="ch">
+                        <option value="India" name="ch" id="ch">India</option>
+                        <option value="USA" name="ch" id="ch">USA</option>
+                        <option value="France" name="ch" id="ch">France</option>
+                        <option value="Germany" name="ch" id="ch">Germany</option>
+                        <option value="Asia" name="ch" id="ch" disabled>Asia</option>
+                    </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="uf">Upload File</label></td>
+                    <td><input type="file" name="uf" id="uf"></input></td>
+                </tr>
+                <tr>
+                   <td> <input type="reset"></input></td>
+                    <td><input type="submit"></input></td>
+                </tr>
+            </table>
+        </fieldset>
+        <fieldset>
+            <legend>Course Details</legend>
+            <table>
+                <tr>
+                    <td><label for="course">Select Course</label></td>
+                    <td>
+                        <select name="course" id="course">
+                            <option name="course" id="course" value="Select">Select the course</option>
+                            <option name="course" id="course" value="Python Full Stack">python Full Stack</option>
+                            <option name="course" id="course" value="Java Full Stack">Java Full Stack</option>
+                            <option name="course" id="course" value="SQL">SQL</option>
+                            <option name="course" id="course" value="Mern">Mern</option>
+                            <option name="course" id="course" value="Devops">Devops</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="known">Languages Known</label></td>
+                    <td><input name="known" id="known" type="checkbox" value="English">English</input>
+                        <input name="known" id="known" type="checkbox" value="Hindi">Hindi</input>
+                        <input name="known" id="known" type="checkbox" value="Telugu">Telugu</input>
+                        <input name="known" id="known" type="checkbox" value="Kannada">Kannada</input>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="comment">Comments</label></td>
+                    <td><textarea name="comment" id="comment"  maxlength="100"></textarea></td>
+                </tr>
+                <tr>
+                    <td><button>Save</button></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+</body>
+</html>
